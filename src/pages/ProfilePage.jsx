@@ -105,7 +105,7 @@ const ProfilePage = () => {
       ): (
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-1">
           {posts.map((post) => {
-            <PostCard key = {post._id} post= {post} /> 
+            return <PostCard key = {post._id} post= {post} /> 
           })}
         </div>
       )}
